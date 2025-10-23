@@ -1,0 +1,9 @@
+# Ignore Python virtual environment
+chatbot_env/
+
+# Ignore model checkpoints
+*.pth
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
